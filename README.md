@@ -1,10 +1,10 @@
-﻿# Mi Primer Proyecto
+# Mi Primer Proyecto
 
 Bienvenido a este repositorio de prueba.
 
 ## Descripcion
 
-Este proyecto es un ejemplo senzillo para practicar Git y GitHub.
+Este proyecto es un ejemplo sencillo para practicar Git y GitHub.
 
 ## Como usar
 
